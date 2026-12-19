@@ -1,0 +1,12 @@
+# Entregas parciales e incrementales
+
+La práctica se organiza en cuatro avances acumulativos. Cada entrega cuenta con carpetas para el informe, presentación, guion de video y evidencias. Los README de cada etapa describen el alcance asignado según la guía oficial.
+
+| Entrega | Secciones | Alcance |
+|---|---|---|
+| 01 — Fundamentos y riesgos | 1, 2 y 3 | Entorno, activos, fundamentos, controles y gestión del riesgo |
+| 02 — Seguridad web | 4 | Arquitectura, riesgos y controles de seguridad web |
+| 03 — Seguridad en bases de datos | 5 | Riesgos, control de acceso y protección de bases de datos |
+| 04 — Redes y propuesta final | 6, 7, 8 y 9 | LAN/Wi-Fi, tráfico, propuesta integral e informe/exposición final |
+
+En esta fase solo se prepara la estructura. No se han desarrollado actividades técnicas ni creado evidencias. Mantén los archivos propios de cada formato en su carpeta y usa únicamente datos y resultados obtenidos de forma legítima.
