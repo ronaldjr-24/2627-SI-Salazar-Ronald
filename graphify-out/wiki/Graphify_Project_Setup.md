@@ -10,8 +10,8 @@
 
 ## Relationships
 
-- [Proposal and Outcomes](Proposal_and_Outcomes.md) (1 shared connections)
-- [Incremental Delivery Plan](Incremental_Delivery_Plan.md) (1 shared connections)
+- [Guide and Risk Foundations](Guide_and_Risk_Foundations.md) (1 shared connections)
+- [Web and Database Security](Web_and_Database_Security.md) (1 shared connections)
 
 ## Source Files
 

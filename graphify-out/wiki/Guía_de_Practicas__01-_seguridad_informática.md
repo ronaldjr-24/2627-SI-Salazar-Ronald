@@ -2,7 +2,7 @@
 
 > God node · 21 connections · `guia/Guia_Practicas_01_Seguridad_Informatica.pdf`
 
-**Community:** [Proposal and Outcomes](Proposal_and_Outcomes.md)
+**Community:** [Guide and Risk Foundations](Guide_and_Risk_Foundations.md)
 
 ## Connections by Relation
 
@@ -14,8 +14,8 @@
 - [Seguridad de aplicaciones web y referencia OWASP](Seguridad_de_aplicaciones_web_y_referencia_OWASP.md) `EXTRACTED`
 - Sección 1 - Caracterización del entorno y activos `EXTRACTED`
 - Sección 5 - Seguridad en bases de datos `EXTRACTED`
-- [Seguridad de redes LAN e inalámbricas](Seguridad_de_redes_LAN_e_inalámbricas.md) `EXTRACTED`
-- [Gestión de amenazas, vulnerabilidades y riesgos](Gestión_de_amenazas,_vulnerabilidades_y_riesgos.md) `EXTRACTED`
+- Seguridad de redes LAN e inalámbricas `EXTRACTED`
+- Gestión de amenazas, vulnerabilidades y riesgos `EXTRACTED`
 - Sección 3 - Gestión de riesgos, amenazas y vulnerabilidades `EXTRACTED`
 - Sección 4 - Seguridad para sistemas web `EXTRACTED`
 - Sección 6 - Seguridad en redes LAN e inalámbricas `EXTRACTED`

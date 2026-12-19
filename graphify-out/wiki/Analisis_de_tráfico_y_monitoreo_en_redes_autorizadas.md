@@ -7,7 +7,7 @@
 ## Connections by Relation
 
 ### conceptually_related_to
-- [Seguridad de redes LAN e inalámbricas](Seguridad_de_redes_LAN_e_inalámbricas.md) `INFERRED`
+- Seguridad de redes LAN e inalámbricas `INFERRED`
 - Trabajo academico en escenarios controlados y autorizados `EXTRACTED`
 
 ### references

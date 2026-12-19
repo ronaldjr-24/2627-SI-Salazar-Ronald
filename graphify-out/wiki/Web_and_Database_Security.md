@@ -1,35 +1,42 @@
 # Web and Database Security
 
-> 9 nodes · cohesion 0.28
+> 14 nodes · cohesion 0.18
 
 ## Key Concepts
 
-- **Herramientas digitales, simuladores y laboratorios recomendados** (6 connections) — `guia/Guia_Practicas_01_Seguridad_Informatica.pdf`
+- **Metodología de cuatro entregas parciales e incrementales** (7 connections) — `entregas/README.md`
 - **Seguridad y control de acceso de bases de datos** (5 connections) — `guia/Guia_Practicas_01_Seguridad_Informatica.pdf`
 - **Seguridad de aplicaciones web y referencia OWASP** (5 connections) — `guia/Guia_Practicas_01_Seguridad_Informatica.pdf`
 - **Sección 5 - Seguridad en bases de datos** (4 connections) — `guia/Guia_Practicas_01_Seguridad_Informatica.pdf`
 - **Sección 4 - Seguridad para sistemas web** (3 connections) — `guia/Guia_Practicas_01_Seguridad_Informatica.pdf`
-- **MySQL, PostgreSQL, MariaDB, SQLite y phpMyAdmin** (2 connections) — `guia/Guia_Practicas_01_Seguridad_Informatica.pdf`
-- **Herramientas de diagramación: Draw.io, Lucidchart, Visio y similares** (2 connections) — `guia/Guia_Practicas_01_Seguridad_Informatica.pdf`
+- **Asignatura Seguridad Informatica UEA-L-UFPTI-015** (3 connections) — `README.md`
+- **Trabajo academico en escenarios controlados y autorizados** (3 connections) — `guia/Guia_Practicas_01_Seguridad_Informatica.pdf`
 - **Prevencion conceptual de inyeccion SQL** (2 connections) — `guia/Guia_Practicas_01_Seguridad_Informatica.pdf`
 - **Laboratorios web controlados: OWASP Juice Shop y DVWA** (2 connections) — `guia/Guia_Practicas_01_Seguridad_Informatica.pdf`
+- **Entrega 02 - Seguridad web** (2 connections) — `entregas/entrega-02-seguridad-web/README.md`
+- **Entrega 03 - Seguridad en bases de datos** (2 connections) — `entregas/entrega-03-seguridad-bases-datos/README.md`
+- **Estudiante: Salazar Ronald** (2 connections) — `README.md`
+- **Actividades t?cnicas pendientes en esta fase** (2 connections) — `README.md`
+- **GAD Municipal de Archidona, Napo, Ecuador** (1 connections) — `README.md`
 
 ## Relationships
 
-- [Proposal and Outcomes](Proposal_and_Outcomes.md) (5 shared connections)
-- [Network and Traffic Security](Network_and_Traffic_Security.md) (2 shared connections)
-- [Incremental Delivery Plan](Incremental_Delivery_Plan.md) (2 shared connections)
-- [Risk and Organization Context](Risk_and_Organization_Context.md) (1 shared connections)
-- [Ethics and Project Status](Ethics_and_Project_Status.md) (1 shared connections)
+- [Guide and Risk Foundations](Guide_and_Risk_Foundations.md) (6 shared connections)
+- [Network and Traffic Security](Network_and_Traffic_Security.md) (4 shared connections)
+- [Graphify Project Setup](Graphify_Project_Setup.md) (1 shared connections)
 
 ## Source Files
 
+- `README.md`
+- `entregas/README.md`
+- `entregas/entrega-02-seguridad-web/README.md`
+- `entregas/entrega-03-seguridad-bases-datos/README.md`
 - `guia/Guia_Practicas_01_Seguridad_Informatica.pdf`
 
 ## Audit Trail
 
-- EXTRACTED: 20 (95%)
-- INFERRED: 1 (5%)
+- EXTRACTED: 26 (96%)
+- INFERRED: 1 (4%)
 - AMBIGUOUS: 0 (0%)
 
 ---

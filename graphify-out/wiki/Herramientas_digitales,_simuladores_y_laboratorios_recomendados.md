@@ -2,7 +2,7 @@
 
 > God node · 6 connections · `guia/Guia_Practicas_01_Seguridad_Informatica.pdf`
 
-**Community:** [Web and Database Security](Web_and_Database_Security.md)
+**Community:** [Network and Traffic Security](Network_and_Traffic_Security.md)
 
 ## Connections by Relation
 

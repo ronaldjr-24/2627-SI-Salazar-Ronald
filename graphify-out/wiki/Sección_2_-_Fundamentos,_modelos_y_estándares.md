@@ -2,12 +2,12 @@
 
 > God node · 5 connections · `guia/Guia_Practicas_01_Seguridad_Informatica.pdf`
 
-**Community:** [Security Foundations](Security_Foundations.md)
+**Community:** [Guide and Risk Foundations](Guide_and_Risk_Foundations.md)
 
 ## Connections by Relation
 
 ### conceptually_related_to
-- [Gestión de amenazas, vulnerabilidades y riesgos](Gestión_de_amenazas,_vulnerabilidades_y_riesgos.md) `INFERRED`
+- Gestión de amenazas, vulnerabilidades y riesgos `INFERRED`
 
 ### references
 - [Guía de Practicas #01: seguridad informática](Guía_de_Practicas__01-_seguridad_informática.md) `EXTRACTED`
