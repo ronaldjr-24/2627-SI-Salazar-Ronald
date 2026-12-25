@@ -16,7 +16,7 @@ Caracterizar el entorno organizacional seleccionado, reconocer y clasificar sus 
 
 ## Organización del avance
 
-- `documento/`: contiene la [propuesta de trabajo en Markdown](documento/propuesta-entregable-01.md) y su [versión en PDF](documento/propuesta-entregable-01.pdf); el informe de resultados se completará cuando se realicen las actividades.
+- `documento/`: contiene la [propuesta de trabajo en Markdown](documento/propuesta-entregable-01.md), su [versión en PDF](documento/propuesta-entregable-01.pdf) y el [borrador del informe de avance](documento/INFORME_AVANCE_01.md) en [Word](documento/INFORME_AVANCE_01.docx) y [PDF](documento/INFORME_AVANCE_01.pdf). El informe todavía tiene evidencias y validaciones pendientes.
 - `presentacion/`: diapositivas de apoyo.
 - `guion-video/`: guion de exposición o video.
 - `evidencias/`: diagramas, matrices y evidencias auténticas.
