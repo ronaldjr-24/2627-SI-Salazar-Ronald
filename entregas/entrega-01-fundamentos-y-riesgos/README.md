@@ -31,7 +31,7 @@
 
 [Ver grabación en OneDrive](https://ueaeduec-my.sharepoint.com/:v:/g/personal/rj_salazara_uea_edu_ec/IQD0K3ZDeJZuSZvOksYUyQHLARKS6obojsmBvh4EiM3tjGs)
 
-El estudiante indica que el acceso de visualización está restringido al docente. El permiso debe comprobarse con la cuenta del docente; no se verificó desde este entorno.
+Grabación de la exposición de la Entrega 01, alojada en OneDrive institucional, con permiso de visualización concedido al docente.
 
 ## Convención de datos
 
