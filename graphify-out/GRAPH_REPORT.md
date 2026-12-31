@@ -1,98 +1,113 @@
-# Graph Report - 2627-SI-Salazar-Ronald  (2026-12-19)
+# Graph Report - 2627-SI-Salazar-Ronald  (2026-12-31)
 
 ## Corpus Check
-- Corpus is ~8,885 words - fits in a single context window. You may not need a graph.
+- 18 files · ~21,284 words
+- Verdict: corpus is large enough that graph structure adds value.
+- Unclassified: 20 file(s) not represented in the graph (top: (none) 18, .drawio 1, .pptx 1)
+- WARNING: 20 of 49 files seen (41%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
 
 ## Summary
-- 60 nodes · 90 edges · 8 communities
-- Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 4 edges (avg confidence: 0.83)
+- 120 nodes · 151 edges · 10 communities
+- Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 4 edges (avg confidence: 0.82)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `4fc41feb`
+- Built from commit: `7de737bd`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
-- Entrega 01 Proposal
-- Scope and Ethical Limits
-- Entrega 01 Activity Plan
-- Proposal Objectives
 - Web and Database Security
-- Network and Traffic Security
+- Informe de prácticas del componente práctico-experimental
 - Guide and Risk Foundations
-- Graphify Project Setup
+- INFORME_AVANCE_01.md
+- Presentación de avance 01 — Fundamentos y riesgos (portada institucional)
+- Guion cronometrado — Entrega 01
+- 04. Controles y matriz de riesgos
+- 01. Contexto y fuentes
+- 05. Registro de procedencia de datos
+- 02. Inventario y clasificación de activos CID
 
 ## God Nodes (most connected - your core abstractions)
 1. `Guía de Practicas #01: seguridad informática` - 21 edges
-2. `Propuesta de trabajo — Entrega 01: fundamentos y riesgos` - 12 edges
-3. `Metodología de cuatro entregas parciales e incrementales` - 7 edges
-4. `Herramientas digitales, simuladores y laboratorios recomendados` - 6 edges
-5. `Seguridad y control de acceso de bases de datos` - 5 edges
-6. `Seguridad de aplicaciones web y referencia OWASP` - 5 edges
-7. `Analisis de tráfico y monitoreo en redes autorizadas` - 5 edges
-8. `Entrega 04 - Redes y propuesta final` - 5 edges
-9. `Sección 2 - Fundamentos, modelos y estándares` - 5 edges
-10. `3. Alcance, supuestos y límites` - 4 edges
+2. `Guion cronometrado — Entrega 01` - 10 edges
+3. `Presentación de avance 01 — Fundamentos y riesgos (portada institucional)` - 9 edges
+4. `04. Controles y matriz de riesgos` - 8 edges
+5. `Informe de prácticas del componente práctico-experimental` - 7 edges
+6. `Metodología de cuatro entregas parciales e incrementales` - 7 edges
+7. `05. Registro de procedencia de datos` - 6 edges
+8. `Herramientas digitales, simuladores y laboratorios recomendados` - 6 edges
+9. `Actividad 3: amenazas y gestión de riesgos` - 5 edges
+10. `01. Contexto y fuentes` - 5 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `Asignatura Seguridad Informatica UEA-L-UFPTI-015` --references--> `Guía de Practicas #01: seguridad informática`  [EXTRACTED]
   README.md → guia/Guia_Practicas_01_Seguridad_Informatica.pdf
-- `Entrega 04 - Redes y propuesta final` --references--> `Sección 8 - Propuesta integral de seguridad`  [EXTRACTED]
-  entregas/entrega-04-redes-y-propuesta-final/README.md → guia/Guia_Practicas_01_Seguridad_Informatica.pdf
-- `Entrega 04 - Redes y propuesta final` --references--> `Sección 9 - Presentacion final`  [EXTRACTED]
-  entregas/entrega-04-redes-y-propuesta-final/README.md → guia/Guia_Practicas_01_Seguridad_Informatica.pdf
 - `Entrega 02 - Seguridad web` --references--> `Sección 4 - Seguridad para sistemas web`  [EXTRACTED]
   entregas/entrega-02-seguridad-web/README.md → guia/Guia_Practicas_01_Seguridad_Informatica.pdf
 - `Entrega 03 - Seguridad en bases de datos` --references--> `Sección 5 - Seguridad en bases de datos`  [EXTRACTED]
   entregas/entrega-03-seguridad-bases-datos/README.md → guia/Guia_Practicas_01_Seguridad_Informatica.pdf
+- `Trabajo academico en escenarios controlados y autorizados` --references--> `Actividades t?cnicas pendientes en esta fase`  [EXTRACTED]
+  guia/Guia_Practicas_01_Seguridad_Informatica.pdf → README.md
+- `Entrega 04 - Redes y propuesta final` --references--> `Sección 6 - Seguridad en redes LAN e inalámbricas`  [EXTRACTED]
+  entregas/entrega-04-redes-y-propuesta-final/README.md → guia/Guia_Practicas_01_Seguridad_Informatica.pdf
 
-## Communities (8 total, 0 thin omitted)
-
-### Community 3 - "Entrega 01 Proposal"
-Cohesion: 0.20
-Nodes (9): 10. Referencias preliminares, 1. Descripción y justificación del caso, 4. Fuentes públicas iniciales y plan de validación, 5. Metodología propuesta, 7. Productos y evidencias previstos, 8. Organización y cronograma, 9. Criterios de revisión de la propuesta, Caso de estudio (+1 more)
-
-### Community 4 - "Scope and Ethical Limits"
-Cohesion: 0.50
-Nodes (4): 3.1 Alcance previsto, 3.2 Supuestos que deberán declararse, 3.3 Límites éticos y de seguridad, 3. Alcance, supuestos y límites
-
-### Community 6 - "Entrega 01 Activity Plan"
-Cohesion: 0.50
-Nodes (4): 6.1 Actividad 1 — Caracterización organizacional y activos, 6.2 Actividad 2 — Fundamentos, modelos, estándares y controles, 6.3 Actividad 3 — Gestión de amenazas, vulnerabilidades y riesgos, 6. Plan de actividades según la guía
-
-### Community 7 - "Proposal Objectives"
-Cohesion: 0.67
-Nodes (3): 2.1 Objetivo general, 2.2 Objetivos específicos, 2. Objetivos
+## Communities (10 total, 0 thin omitted)
 
 ### Community 0 - "Web and Database Security"
-Cohesion: 0.18
-Nodes (12): Seguridad y control de acceso de bases de datos, Prevencion conceptual de inyeccion SQL, Laboratorios web controlados: OWASP Juice Shop y DVWA, Seguridad de aplicaciones web y referencia OWASP, Entrega 02 - Seguridad web, Entrega 03 - Seguridad en bases de datos, Metodología de cuatro entregas parciales e incrementales, Sección 4 - Seguridad para sistemas web (+4 more)
+Cohesion: 0.14
+Nodes (15): Entrega 02 - Seguridad web, Entrega 03 - Seguridad en bases de datos, Metodología de cuatro entregas parciales e incrementales, Regla de consulta Graphify desde Copilot, Memoria local Graphify del proyecto, Seguridad y control de acceso de bases de datos, Sección 4 - Seguridad para sistemas web, Sección 5 - Seguridad en bases de datos (+7 more)
 
-### Community 1 - "Network and Traffic Security"
-Cohesion: 0.24
-Nodes (10): MySQL, PostgreSQL, MariaDB, SQLite y phpMyAdmin, Herramientas de diagramación: Draw.io, Lucidchart, Visio y similares, Seguridad de redes LAN e inalámbricas, Simuladores de redes: Cisco Packet Tracer, GNS3 y EVE-NG, Herramientas digitales, simuladores y laboratorios recomendados, Analisis de tráfico y monitoreo en redes autorizadas, Wireshark y herramientas de monitoreo como Wazuh, Entrega 04 - Redes y propuesta final (+2 more)
+### Community 1 - "Informe de prácticas del componente práctico-experimental"
+Cohesion: 0.11
+Nodes (19): Actividad 1: caracterización e inventario de activos, Actividad 2: fundamentos, estándares y controles, Actividad 3: amenazas y gestión de riesgos, Alcance, método y procedencia, Anexos y evidencias, Bibliografía, Conclusiones, Contexto documentado (+11 more)
 
 ### Community 2 - "Guide and Risk Foundations"
-Cohesion: 0.32
-Nodes (11): Informe y presentacion final de la práctica, Propuesta integral de seguridad informática, Estandares y marcos ISO/IEC 27001, ISO/IEC 27002 y NIST, Gestión de amenazas, vulnerabilidades y riesgos, Entrega 01 - Fundamentos y riesgos, Sección 1 - Caracterización del entorno y activos, Sección 2 - Fundamentos, modelos y estándares, Sección 3 - Gestión de riesgos, amenazas y vulnerabilidades (+3 more)
+Cohesion: 0.17
+Nodes (21): Entrega 01 - Fundamentos y riesgos, Entrega 04 - Redes y propuesta final, MySQL, PostgreSQL, MariaDB, SQLite y phpMyAdmin, Herramientas de diagramación: Draw.io, Lucidchart, Visio y similares, Informe y presentacion final de la práctica, Propuesta integral de seguridad informática, Estandares y marcos ISO/IEC 27001, ISO/IEC 27002 y NIST, Seguridad de redes LAN e inalámbricas (+13 more)
 
-### Community 5 - "Graphify Project Setup"
-Cohesion: 0.67
-Nodes (3): Memoria local Graphify del proyecto, Regla de consulta Graphify desde Copilot, Instructivo de configuracion base del proyecto
+### Community 3 - "INFORME_AVANCE_01.md"
+Cohesion: 0.16
+Nodes (9): Alcance de la entrega, Método y límites, Nota de planificación inicial — Entrega 01, Productos previstos y estado actual, 03. Diagrama general del entorno inicial, Diagrama, Fuente relacionada, Lectura del modelo (+1 more)
+
+### Community 4 - "Presentación de avance 01 — Fundamentos y riesgos (portada institucional)"
+Cohesion: 0.18
+Nodes (9): Diapositiva 1 — Fundamentos y riesgos, Diapositiva 2 — Contexto y alcance, Diapositiva 3 — Lo observado y lo no verificado, Diapositiva 4 — Inventario preliminar de activos | CID, Diapositiva 5 — Diagrama conceptual del entorno, Diapositiva 6 — Fundamentos, marcos y controles propuestos, Diapositiva 7 — Riesgos prioritarios y tratamiento, Diapositiva 8 — Conclusiones y siguientes pasos (+1 more)
+
+### Community 5 - "Guion cronometrado — Entrega 01"
+Cohesion: 0.20
+Nodes (10): 00:00–00:35 | Diapositiva 1 — Presentación, 00:35–01:20 | Diapositiva 2 — Contexto y alcance, 01:20–02:05 | Diapositiva 3 — Lo observado y lo no verificado, 02:05–02:55 | Diapositiva 4 — Activos y clasificación CID, 02:55–03:45 | Diapositiva 5 — Diagrama conceptual, 03:45–04:35 | Diapositiva 6 — Fundamentos, estándares y controles, 04:35–05:30 | Diapositiva 7 — Riesgos y prioridades, 05:30–06:00 | Diapositiva 8 — Cierre (+2 more)
+
+### Community 6 - "04. Controles y matriz de riesgos"
+Cohesion: 0.25
+Nodes (8): 04. Controles y matriz de riesgos, Activos, amenazas y controles propuestos, Criterios de riesgo, Justificación de prioridades, Matriz preliminar, Principios, Referencias, Relación académica con ISO/IEC y NIST CSF 2.0
+
+### Community 7 - "01. Contexto y fuentes"
+Cohesion: 0.29
+Nodes (6): 01. Contexto y fuentes, Clasificación de afirmaciones, Contexto y procedencia, Límites y ética, Marcos consultados, Referencias
+
+### Community 8 - "05. Registro de procedencia de datos"
+Cohesion: 0.33
+Nodes (6): 05. Registro de procedencia de datos, Fuentes y uso, Propósito, Referencias de los marcos, Reglas aplicadas, Transparencia sobre evidencia visual
+
+### Community 9 - "02. Inventario y clasificación de activos CID"
+Cohesion: 0.40
+Nodes (5): 02. Inventario y clasificación de activos CID, Criterio de clasificación, Fuentes, Interpretación y límites, Inventario preliminar
 
 ## Knowledge Gaps
 - **2 isolated node(s):** `GAD Municipal A ? Caso de estudio anonimizado`, `Regla de consulta Graphify desde Copilot`
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 19 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 61 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Guía de Practicas #01: seguridad informática` connect `Guide and Risk Foundations` to `Web and Database Security`, `Network and Traffic Security`, `Graphify Project Setup`?**
-  _High betweenness centrality (0.278) - this node is a cross-community bridge._
+- **Why does `Informe de prácticas del componente práctico-experimental` connect `Informe de prácticas del componente práctico-experimental` to `INFORME_AVANCE_01.md`?**
+  _High betweenness centrality (0.098) - this node is a cross-community bridge._
 - **What connects `GAD Municipal A ? Caso de estudio anonimizado`, `Regla de consulta Graphify desde Copilot` to the rest of the system?**
   _2 weakly-connected nodes found - possible documentation gaps or missing edges._
-- **Why does `Propuesta de trabajo — Entrega 01: fundamentos y riesgos` connect `Entrega 01 Proposal` to `Scope and Ethical Limits`, `Entrega 01 Activity Plan`, `Proposal Objectives`?**
-  _High betweenness centrality (0.102) - this node is a cross-community bridge._
-- **Why does `Instructivo de configuracion base del proyecto` connect `Graphify Project Setup` to `Web and Database Security`, `Guide and Risk Foundations`?**
-  _High betweenness centrality (0.048) - this node is a cross-community bridge._
+- **Should `Web and Database Security` be split into smaller, more focused modules?**
+  _Cohesion score 0.13970588235294118 - nodes in this community are weakly interconnected._
+- **Why does `Guía de Practicas #01: seguridad informática` connect `Guide and Risk Foundations` to `Web and Database Security`?**
+  _High betweenness centrality (0.068) - this node is a cross-community bridge._
+- **Should `Informe de prácticas del componente práctico-experimental` be split into smaller, more focused modules?**
+  _Cohesion score 0.10526315789473684 - nodes in this community are weakly interconnected._
