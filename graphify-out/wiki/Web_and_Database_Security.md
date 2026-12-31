@@ -17,7 +17,7 @@
 - **Entrega 03 - Seguridad en bases de datos** (2 connections) — `entregas/entrega-03-seguridad-bases-datos/README.md`
 - **Estudiante: Salazar Ronald** (2 connections) — `README.md`
 - **Actividades t?cnicas pendientes en esta fase** (2 connections) — `README.md`
-- **GAD Municipal de Archidona, Napo, Ecuador** (1 connections) — `README.md`
+- **GAD Municipal A ? Caso de estudio anonimizado** (1 connections) — `README.md`
 
 ## Relationships
 

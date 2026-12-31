@@ -9,4 +9,4 @@ La práctica se organiza en cuatro avances acumulativos. Cada entrega cuenta con
 | 03 — Seguridad en bases de datos | 5 | Riesgos, control de acceso y protección de bases de datos |
 | 04 — Redes y propuesta final | 6, 7, 8 y 9 | LAN/Wi-Fi, tráfico, propuesta integral e informe/exposición final |
 
-En esta fase solo se prepara la estructura. No se han desarrollado actividades técnicas ni creado evidencias. Mantén los archivos propios de cada formato en su carpeta y usa únicamente datos y resultados obtenidos de forma legítima.
+La Entrega 01 contiene un avance documental y académico; no se realizaron pruebas técnicas. Las entregas 02, 03 y 04 permanecen como estructura preparada, sin actividades desarrolladas. Mantén cada producto en su carpeta y utiliza únicamente datos y resultados obtenidos de forma legítima.

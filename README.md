@@ -8,7 +8,7 @@
 | Código | UEA-L-UFPTI-015 |
 | Universidad | Universidad Estatal Amazónica |
 | Estudiante | Salazar Ronald |
-| Institución seleccionada | GAD Municipal de Archidona, Napo, Ecuador |
+| Institución seleccionada | GAD Municipal A – Caso de estudio anonimizado |
 | Práctica | Guía de Prácticas #01: diseño, análisis y evaluación de un esquema integral de seguridad informática |
 | Duración indicada en la guía | 32 horas |
 
@@ -38,7 +38,8 @@ El trabajo se documentará en el formato de la Universidad Estatal Amazónica, c
 - El análisis de tráfico debe realizarse únicamente en redes propias, simuladas o autorizadas.
 - La inyección SQL se aborda desde un enfoque preventivo y conceptual, con medidas de mitigación.
 - Las evidencias deben corresponder al trabajo realizado; no se deben fabricar capturas, resultados ni datos institucionales.
-- No se presumen detalles internos del GAD Municipal de Archidona: se documentarán solo datos obtenidos legítimamente y se usarán supuestos claramente identificados cuando corresponda.
+- El caso real se presenta como **GAD Municipal A – Caso de estudio anonimizado**. No se incluyen ubicación, dominio, nombres de funcionarios ni capturas identificables.
+- Se diferencian los datos públicos revisados, los elementos no verificados y las propuestas académicas; no se presumen detalles internos.
 
 ## Herramientas recomendadas por la guía
 
@@ -54,7 +55,7 @@ El trabajo se documentará en el formato de la Universidad Estatal Amazónica, c
 
 ## Hoja de ruta y checklist
 
-- [ ] **Entrega 01 — Secciones 1, 2 y 3:** caracterizar el entorno y activos; documentar fundamentos y controles; identificar amenazas y priorizar riesgos.
+- [x] **Entrega 01 — Secciones 1, 2 y 3:** avance documental preparado; quedan pendientes la revisión docente y la grabación del video.
 - [ ] **Entrega 02 — Sección 4:** diseñar el escenario web, analizar riesgos de referencia OWASP y documentar controles y revisión autorizada.
 - [ ] **Entrega 03 — Sección 5:** definir controles de acceso y protección de la base de datos y explicar la prevención de inyección SQL.
 - [ ] **Entrega 04 — Secciones 6, 7, 8 y 9:** diseñar la red LAN/Wi-Fi, analizar tráfico autorizado, integrar la propuesta y preparar informe y exposición final.
@@ -68,8 +69,9 @@ La distribución y los objetivos de cada etapa se detallan en [entregas/README.m
 ## Estado del proyecto
 
 - **Configuración base:** documentación y estructura preparadas; guía oficial e instructivo conservados en `guia/`.
-- **Institución seleccionada:** GAD Municipal de Archidona, Napo, Ecuador.
-- **Actividades técnicas:** pendientes; no se han realizado escaneos, pruebas, análisis de sistemas institucionales ni se han generado evidencias técnicas.
+- **Institución de referencia:** GAD Municipal A – Caso de estudio anonimizado.
+- **Entrega 01:** informe, presentación, guion, inventario, diagrama y matriz preparados como avance documental/académico. El [README de la entrega](entregas/entrega-01-fundamentos-y-riesgos/README.md) incluye el enlace de OneDrive con acceso restringido al docente.
+- **Actividades técnicas:** no se realizaron escaneos, pruebas, intentos de acceso ni análisis de sistemas institucionales.
 - **Git:** repositorio local inicializado en `main`, conectado al repositorio público de GitHub; la configuración base se publica desde esta rama.
 - **Graphify:** instalado y configurado para VS Code y el formato `.agents`; el grafo inicial, el informe, la visualización y la wiki están generados en `graphify-out/`.
-- **Siguiente paso:** desarrollar la Entrega 01 cuando corresponda, usando información pública o autorizada, registrando claramente cualquier supuesto y solicitando permiso antes de interactuar con sistemas reales.
+- **Siguiente paso:** confirmar que el docente pueda abrir la grabación de OneDrive.

@@ -82,7 +82,7 @@ Cohesion: 0.67
 Nodes (3): Memoria local Graphify del proyecto, Regla de consulta Graphify desde Copilot, Instructivo de configuracion base del proyecto
 
 ## Knowledge Gaps
-- **2 isolated node(s):** `GAD Municipal de Archidona, Napo, Ecuador`, `Regla de consulta Graphify desde Copilot`
+- **2 isolated node(s):** `GAD Municipal A ? Caso de estudio anonimizado`, `Regla de consulta Graphify desde Copilot`
   These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 19 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 
 ## Suggested Questions
@@ -90,7 +90,7 @@ _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `Guía de Practicas #01: seguridad informática` connect `Guide and Risk Foundations` to `Web and Database Security`, `Network and Traffic Security`, `Graphify Project Setup`?**
   _High betweenness centrality (0.278) - this node is a cross-community bridge._
-- **What connects `GAD Municipal de Archidona, Napo, Ecuador`, `Regla de consulta Graphify desde Copilot` to the rest of the system?**
+- **What connects `GAD Municipal A ? Caso de estudio anonimizado`, `Regla de consulta Graphify desde Copilot` to the rest of the system?**
   _2 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Why does `Propuesta de trabajo — Entrega 01: fundamentos y riesgos` connect `Entrega 01 Proposal` to `Scope and Ethical Limits`, `Entrega 01 Activity Plan`, `Proposal Objectives`?**
   _High betweenness centrality (0.102) - this node is a cross-community bridge._

@@ -1,0 +1,64 @@
+<mxfile host="app.diagrams.net" modified="2026-12-25T06:35:00.000Z" agent="Copilot" version="24.7.17" type="device">
+  <diagram id="gad-municipal-a-contexto" name="Entorno inicial">
+    <mxGraphModel dx="1280" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="800" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="citizen" value="Ciudadanía&lt;br&gt;(consulta pública)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="40" y="150" width="180" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="portal" value="Portal institucional&lt;br&gt;(observado)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#000000;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="290" y="150" width="220" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="publicinfo" value="Información pública&lt;br&gt;servicios / trámites" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="590" y="80" width="240" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="online" value="Enlace a consulta en línea&lt;br&gt;(servicio no verificado)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="590" y="220" width="240" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#000000;fontColor=#000000;" edge="1" parent="1" source="citizen" target="portal">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#000000;fontColor=#000000;" edge="1" parent="1" source="portal" target="publicinfo">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;endArrow=block;endFill=1;strokeColor=#000000;fontColor=#000000;" edge="1" parent="1" source="portal" target="online">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="hypothetical" value="Escenario académico hipotético — no representa la red real" style="swimlane;whiteSpace=wrap;html=1;rounded=0;startSize=35;dashed=1;fillColor=#ffffff;swimlaneFillColor=#f5f5f5;strokeColor=#000000;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="60" y="400" width="1110" height="310" as="geometry"/>
+        </mxCell>
+        <mxCell id="roles" value="Usuarios y roles&lt;br&gt;genéricos" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" vertex="1" parent="hypothetical">
+          <mxGeometry x="40" y="100" width="180" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="lan" value="Red LAN / Wi-Fi&lt;br&gt;simulada" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" vertex="1" parent="hypothetical">
+          <mxGeometry x="300" y="100" width="180" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="app" value="Aplicación de trámite&lt;br&gt;hipotética" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" vertex="1" parent="hypothetical">
+          <mxGeometry x="560" y="100" width="190" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="db" value="Base de datos&lt;br&gt;hipotética" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" vertex="1" parent="hypothetical">
+          <mxGeometry x="830" y="100" width="180" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="controls" value="Controles propuestos&lt;br&gt;acceso / respaldo / registro / monitoreo" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#000000;fontColor=#000000;" vertex="1" parent="hypothetical">
+          <mxGeometry x="300" y="210" width="450" height="65" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#000000;fontColor=#000000;" edge="1" parent="hypothetical" source="roles" target="lan">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#000000;fontColor=#000000;" edge="1" parent="hypothetical" source="lan" target="app">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#000000;fontColor=#000000;" edge="1" parent="hypothetical" source="app" target="db">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;endArrow=block;endFill=1;strokeColor=#000000;fontColor=#000000;" edge="1" parent="hypothetical" source="controls" target="app">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;endArrow=block;endFill=1;strokeColor=#000000;fontColor=#000000;" edge="1" parent="hypothetical" source="controls" target="db">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
